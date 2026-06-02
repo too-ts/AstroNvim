@@ -22,13 +22,6 @@ return {
       }
     end,
   },
-  -- highlight similar words
-  {
-    "RRethy/vim-illuminate",
-    opts = {
-      delay = 10,
-    },
-  },
   -- ghost text
   {
     "hrsh7th/nvim-cmp",
