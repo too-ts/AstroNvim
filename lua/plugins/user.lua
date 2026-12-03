@@ -15,7 +15,7 @@ return {
       require("lsp_signature").setup {
         doc_lines = 0,
         floating_window = true,
-        hint_prefix = "> ",
+        hint_prefix = "🐱> ",
         handler_opts = {
           border = "rounded",
         },
@@ -68,6 +68,13 @@ return {
   {
     "AstroNvim/astrocore",
     opts = {
+      options = {
+        opt = {
+          foldenable = false,
+          foldmethod = "manual",
+          foldcolumn = "0",
+        },
+      },
       mappings = {
         n = {
           ["L"] = { function() require("astrocore.buffer").nav(vim.v.count1) end, desc = "Next buffer" },
